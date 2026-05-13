@@ -1,0 +1,31 @@
+# Binários
+/bin/
+/build/
+/dist/
+campanello
+server
+
+# Cobertura e perfis
+*.out
+*.test
+coverage.txt
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Dados (SQLite)
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
